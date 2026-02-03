@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> School Info</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -13,7 +16,7 @@
         }
 
         header {
-            background-color: #6a0a9e;
+            background-color: darkblue;
             color: white;
             padding: 1rem;
             text-align: center;
@@ -78,45 +81,89 @@
         <img src="./Blue_and_Yellow_Modern_School_Logo-removebg-preview.png" alt="" height="100px" width="100px">
     </nav>
 
+    <section id="home" class="intro">
+        <h2>Welcome to School info </h2>
+        <p>School info is a premier educational institution dedicated to fostering academic excellence, creativity,
+            and personal growth. Located in the heart of Springfield, we offer a comprehensive curriculum,
+            state-of-the-art facilities, and a supportive community for students from grades 9-12. Our mission is to
+            prepare students for success in college, career, and life.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Established in 1995, School info has a rich history of academic achievements and extracurricular
+            activities. We pride ourselves on our diverse student body and dedicated faculty. Key features include
+            advanced STEM programs, arts and athletics, and community service initiatives.</p>
+        🔬 School Laboratory – Introduction
+
+       <P> School laboratory wo jagah hoti hai jahan students experiments ke zariye cheezon ko practically samajhte
+        hain. Science lab, computer lab ya language lab students ke skills aur understanding ko improve karti hai.
+        Lab mein kaam karna learning ko aur interesting bana deta hai.
+
+        school_Library Canteen school ke andar sthit hoti hai aur yeh students ko fresh aur swachh bhojan pradan
+        karti hai. Yahan students apne doston ke saath baith kar khana khate hain aur thoda relax karte hain.</P>
+    </section>
+
+
     <div class="container">
-        <section id="home" class="intro">
-            <h2>Welcome to School info </h2>
-            <p>School info is a premier educational institution dedicated to fostering academic excellence, creativity,
-                and personal growth. Located in the heart of Springfield, we offer a comprehensive curriculum,
-                state-of-the-art facilities, and a supportive community for students from grades 9-12. Our mission is to
-                prepare students for success in college, career, and life.</p>
-        </section>
+        <div class="row">
+    <div class="card" style="width: 18rem;">
+        <img src="./784784p888EDNmain820Davis-article-pic1.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+        </div>
+        <div class="row">
+            <div class="card" style="width: 18rem;">
+                <img src="./greenwood-high-school-hallway.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+                </div>
+    </div>
 
-        <section id="about">
-            <h2>About Us</h2>
-            <p>Established in 1995, School info has a rich history of academic achievements and extracurricular
-                activities. We pride ourselves on our diverse student body and dedicated faculty. Key features include
-                advanced STEM programs, arts and athletics, and community service initiatives.</p>
-            🔬 School Laboratory – Introduction
 
-            School laboratory wo jagah hoti hai jahan students experiments ke zariye cheezon ko practically samajhte
-            hain. Science lab, computer lab ya language lab students ke skills aur understanding ko improve karti hai.
-            Lab mein kaam karna learning ko aur interesting bana deta hai.
+                <div class="row">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./istockphoto-171306436-612x612.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                          <h5 class="card-title">Card title</h5>
+                          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                          <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                      </div>
+                        </div>
+                        <div class="row">
+                            <div class="card" style="width: 18rem;">
+                                <img src="./greenwood-high-school-hallway.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                  <h5 class="card-title">Card title</h5>
+                                  <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+    </div>
 
-            school_Library Canteen school ke andar sthit hoti hai aur yeh students ko fresh aur swachh bhojan pradan
-            karti hai. Yahan students apne doston ke saath baith kar khana khate hain aur thoda relax karte hain.
-        </section>
+    <section id="location">
+        <h2>Our Location</h2>
+        <p>Find us at 123 Maple Street, Springfield, IL 62701.</p>
+        <div class="map">
+            <!-- Embedded Google Map for fictional location (Springfield, IL) -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617!2d-89.650148!3d39.781721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880b2b3c3c3c3c3d%3A0x1234567890abcdef!2sSpringfield%2C%20IL!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
 
-        <section id="location">
-            <h2>Our Location</h2>
-            <p>Find us at 123 Maple Street, Springfield, IL 62701.</p>
-            <div class="map">
-                <!-- Embedded Google Map for fictional location (Springfield, IL) -->
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617!2d-89.650148!3d39.781721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880b2b3c3c3c3c3d%3A0x1234567890abcdef!2sSpringfield%2C%20IL!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
-                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-            </div>
-        </section>
-
-        <section id="contact">
-            <h2>Contact Information</h2>
-            <p>Phone: (555) 123-4567<br>Email: info@schoolinfo.edu<br>Website: www.schoolinfo.edu</p>
-        </section>
+    <section id="contact">
+        <h2>Contact Information</h2>
+        <p>Phone: (555) 123-4567<br>Email: info@schoolinfo.edu<br>Website: www.schoolinfo.edu</p>
+    </section>
     </div>
 
     <footer>
@@ -162,7 +209,7 @@
 
         <url>
             <loc>https://gothhajischool.edu/spiritual-life</loc>
-            
+
         </url>
         <url>
             <loc>https://gothhajischool.edu/spiritual-life/daily-practices</loc>
@@ -230,16 +277,10 @@
         </url>
 
     </urlset>
-    <script>
-        // Simple script to make navbar links scroll to sections
-        document.querySelectorAll('nav a').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                target.scrollIntoView({ behavior: 'smooth' });
-            });
-        });
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
 </body>
 
 </html>
